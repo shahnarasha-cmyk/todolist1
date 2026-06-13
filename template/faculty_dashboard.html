@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>Faculty Dashboard</title>
+</head>
+
+<body>
+    <h1>Faculty Dashboard</h1>
+
+    <ul>
+        <li>View Courses</li>
+        <li>Mark Attendance</li>
+        <li>Assign Grades</li>
+        <li>View Students</li>
+    </ul>
+
+    <a href="{% url 'attendance' %}">Attendance</a><br><br>
+
+    <a href="{% url 'grades' %}">Grades</a><br><br>
+
+    <a href="{% url 'home' %}">Logout</a>
+
+</body>
+
+</html>
